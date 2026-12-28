@@ -6,7 +6,7 @@ include(FetchContent)
 FetchContent_Declare(JUCE GIT_REPOSITORY https://github.com/juce-framework/JUCE.git GIT_TAG 8.0.4 GIT_SHALLOW TRUE)
 FetchContent_MakeAvailable(JUCE)
 juce_add_plugin(TrapDrums
-  PRODUCT_NAME "Trap Drums" COMPANY_NAME "TrapDrums"
+  PRODUCT_NAME "Trap Drums" COMPANY_NAME "plug-ia sss"
   PLUGIN_MANUFACTURER_CODE Trpd PLUGIN_CODE Tdr1 FORMATS VST3
   IS_SYNTH TRUE NEEDS_MIDI_INPUT TRUE NEEDS_MIDI_OUTPUT TRUE
   VST3_CATEGORIES Instrument)
